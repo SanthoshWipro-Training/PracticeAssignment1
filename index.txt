@@ -1,0 +1,10 @@
+Java Questions 
+
+Q1: What is Java?
+A: Java is a high-level, object-oriented programming language.
+
+Q2: What is JVM?
+A: JVM stands for Java Virtual Machine. It executes Java programs.
+
+Q3: What is OOP?
+A: OOP means Object-Oriented Programming.
